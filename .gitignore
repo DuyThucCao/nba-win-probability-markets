@@ -5,3 +5,4 @@ data/processed/
 results/predictions.csv
 __pycache__/
 .DS_Store
+INTERVIEW_GUIDE.md

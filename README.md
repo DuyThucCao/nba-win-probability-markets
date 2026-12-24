@@ -11,8 +11,7 @@ strictly out of sample against no-vig probabilities implied by closing
 moneylines. It is not a trading strategy, and nothing here shows a tradable
 profit.
 
-*Built with AI assistance. I reviewed and ran the code and can explain every
-step. See `INTERVIEW_GUIDE.md`.*
+*Built with AI assistance. I reviewed and ran the code.*
 
 ## Results (out of sample, 2012-13 to 2022-23, 13,486 games)
 
